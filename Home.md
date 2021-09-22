@@ -2,28 +2,63 @@
 
 Please, read them carefully :smile:
 
-## Coding Standard
+## History
 
-### Group Rules
+> This document will be updated as soon as there is a legitimate party who cares to tell the story of history of this community.
 
-#### Things you should know when joining GNU/Weeb:
+I don't really know the history of this community. I will write as much as I know.
 
-1. Use common sense. [[3]](#3)
-2. Most of the members here are Indonesians, hence Bahasa Indonesia and English language are allowed. [[1]](#1)
-3. No harsh words or slurs allowed, words like "fuck, shit" are okay within boundaries. [[1]](#1) [[2]](#2) [[3]](#3)
-4. Don't spam stickers nor messages. [[2]](#2) [[3]](#3)
-5. You can promote your groups or channels on Saturday and Sunday GMT+07, as long as it's SFW, not a crypto or scam, and **NOT A WHATSAPP GROUP**. [[1]](#1) [[3]](#3)
-6. No NSFW allowed except if you have already given permission or the admins are asking for it. [[2]](#2) [[3]](#3)
-7. Don't send sketchy and/or spam links (for instance referral links). [[3]](#3)
+This community firstly appeared on Telegram @GNUWibu. This community was firstly created by @mnabila. It was named GNU/Wibu. I knew this group from @GNULinuxIndonesia group.
+
+Someone with username @ddrm_phrase sent this message at 8 February 2020, 6:35 PM (GMT+7).
+
+> Ijin share #oot min, kalo gak boleh hapus aja, hehe. Monggo yg merasa _users UNIX like_ dan merasa wibu, silahkan _join_. _Let's be the real vvibu together_ :grin:  
+> @GNUWibu  
+> -- @ddrm_phrase
+
+> Permission to share #oot admin (_min_), if it's not allowed just delete it, hehe. Please (_Monggo_ [jw]) who feel LINUX like users and a Weaboo (_Wibu_), come join in. Let's be the real _vvibu_ (Weaboo) together :grin:  
+> @GNUWibu  
+> -- @ddrm_phrase
+
+You can see the message here: https://t.me/GNULinuxIndonesia/424682
+
+I was not a highly active member in this community, I was just a lonely soul and not really interested in the conversation. I didn't have much time to communicate with this community.
+
+Several months later, I don't really know what was going during that time. I just saw @Ryne4S as the group owner, and several members who I know had left the group, some of them are @rLapz, @mnabila (yes the group creator), (some people I've forgotten their username).
+
+And everything went well after that. I don't really care about, though.
+
+Timeline history:
+- 13 March 2021 - @Ryne4S changed the group username to @GNUWeeb (previously @GNUWibu).
+- 21 March 2021 - We bought a domain name [gnuweeb.org](https://gnuweeb.org "gnuweeb.org").
+- 26 March 2021 - We created @GNUWeebTDD Telegram group. This group is where the open source software development discussion is going.
+- 21 May 2021 - @nrudesu created a Discord server for GNUWeeb (https://discord.gg/RjFjhzEH9c).
+
+See also: First public message on GNUWeeb Telegram group: https://t.me/GNUWeeb/1
+
+-- Ammar F (@ammarfaizi2) 
+
+## Group Rules
+
+#### Things you should know when joining GNU/Weeb
+
+1. Use common sense. [[3]](#pun3)
+2. Most of the members here are Indonesians, hence Bahasa Indonesia and English language are allowed. [[1]](#pun1)
+3. No harsh words or slurs allowed, words like "fuck, shit" are okay within boundaries. [[1]](#pun1) [[2]](#pun2) [[3]](#pun3)
+4. Don't spam stickers nor messages. [[2]](#pun2) [[3]](#pun3)
+5. You can promote your groups or channels on Saturday and Sunday GMT+07, as long as it's SFW, not a crypto or scam, and **NOT A WHATSAPP GROUP**. [[1]](#pun1) [[3]](#pun3)
+6. No NSFW allowed except if you have already given permission or the admins are asking for it. [[2]](#pun2) [[3]](#pun3)
+7. Don't send sketchy and/or spam links (for instance referral links). [[3]](#pun3)
 8. Debate is encouraged.
 9. Be polite and have fun, you can talk about OOT stuff here (except **KPOP**).
 10. If you see someone is not abiding the rules, /report them and wait until admins come to handle.
 
 #### Punishments
-
-1. Will get called out from admins.
-2. /warn, 5 warns = mute
-3. /tmute, /mute, /ban
+<ol>
+  <li id="pun1">Will get called out from admins.</li>
+  <li id="pun2">/warn, 5 warns = mute</li>
+  <li id="pun3">/tmute, /mute, /ban</li>
+</ol>
 
 #### GNU/Weeb Debate Ethics
 
@@ -33,9 +68,9 @@ Please, read them carefully :smile:
 
 #### GNU/Weeb Admins
 - [@ddrm_phrase](https://t.me/ddrm_phrase "@ddrm_phrase")
-- @lappretard(https://t.me/lappretard "@lappretard")
-- @ammarfaizi2(https://t.me/ammarfaizi2 "@ammarfaizi2")
-- @nrudesu(https://t.me/nrudesu "nrudesu")
+- [@lappretard](https://t.me/lappretard "@lappretard")
+- [@ammarfaizi2](https://t.me/ammarfaizi2 "@ammarfaizi2")
+- [@nrudesu](https://t.me/nrudesu "nrudesu")
 
 Go to [@GNUNetwork](https://t.me/gnunetwork "@GNUNetwork") for more channels.
 
@@ -43,32 +78,43 @@ Go to [@GNUNetwork](https://t.me/gnunetwork "@GNUNetwork") for more channels.
 
 If you have anything to say about our group, feel free to contact [@Ryne4S](https://t.me/Ryne4S "@Ryne4S").
 
+## Coding Standard
+
 ### Commit Rules
 
 1. Commit in **MUST** contain a real email address.
 2. Commit in pull request **MUST** be signed with GPG (GNU Privacy Guard). You can ask the maintainer to sign your commit via pacthes if you don't want to sign it yourself.  
 For further information, see:
-    - (https://docs.github.com/en/github/authenticating-to-github/telling-git-about-your-signing-key)
-    - (https://docs.github.com/en/github/authenticating-to-github/signing-commits)
+    - https://docs.github.com/en/github/authenticating-to-github/telling-git-about-your-signing-key
+    - https://docs.github.com/en/github/authenticating-to-github/signing-commits
 3. Commit message **SHOULD** contain explanation about the changes.
-4. Commits **MUST** always contain "Signed-off-by" tag with corresponding email address (except for merge commit. Merge commit may not have sign-off).  
-Commit format will be like this:  
-    **Title**  
-    *empty line*  
-    **Description**  
-    *empty line*  
-    **Signed-off-by with your name and email**  
-  
-    Example:  
-    > commit b0979d16ec3357d03a3396b8c0658f7bcaceb943  
-    > Author: Ammar Faizi \<ammarfaizi2@gmail.com\>  
-    > Date: Thu Dec 17 09:06:44 2020 +0700  
-    >  
-    > server: Fix wrong size of memset   *--title*  
-    >   
-    > The size passed to memset was wrong because the array argument was actually a decayed pointer, fix this by multiplying the sizeof(*ptr) with the number of elements in the array.   *--description*  
-    >   
-    > Signed-off-by: Ammar Faizi \<ammarfaizi2@gmail.com\>   *--Signed-off-by*
+4. Commits **MUST** always contain "Signed-off-by" tag with corresponding email address (except for merge commit. Merge commit may not have sign-off).
+
+    Commit format will be like this:
+
+    > **Title**
+    >
+    > _empty line_
+    >
+    > **Description**
+    >
+    > _empty line_
+    >
+    > **Signed-off-by with your name and email**
+
+    Example:
+    > commit b0979d16ec3357d03a3396b8c0658f7bcaceb943
+    >
+    > Author: Ammar Faizi \<ammarfaizi2@gmail.com\>
+    >
+    > Date: Thu Dec 17 09:06:44 2020 +0700
+
+        server: Fix wrong size of memset
+        
+        The size passed to memset was wrong because the array argument was actually a decayed pointer.  
+        Fix this by multiplying the sizeof(*ptr) with the number of elements in the array.
+
+        Signed-off-by: Ammar Faizi <ammarfaizi2@gmail.com>
   
     Extra: Commit message should be word wrapped 72 chars. Somethings should not be word-wrapped, they maybe some kind of quoted text like long compiler error messages, oops reports or whatever. Things that have a certain specific format.
   
