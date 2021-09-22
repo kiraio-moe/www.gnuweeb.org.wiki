@@ -1,6 +1,8 @@
 # Welcome to the [GNU/Weeb](https://gnuweeb.org "GNU/Weeb") wiki!
 
-Please, read them carefully :smile:
+**We are working to build community through Open Source community**
+
+We're an enthusiastic community with high dedication to Free Open Source Software (FOSS). We also like Anime (well, you've seen the name). We will always try to provide the best possible contributions to the community through our projects.
 
 ## History
 
@@ -42,22 +44,22 @@ See also: First public message on GNUWeeb Telegram group: https://t.me/GNUWeeb/1
 
 #### Things you should know when joining GNU/Weeb
 
-1. Use common sense. [[3]](#pun3)
-2. Most of the members here are Indonesians, hence Bahasa Indonesia and English language are allowed. [[1]](#pun1)
-3. No harsh words or slurs allowed, words like "fuck, shit" are okay within boundaries. [[1]](#pun1) [[2]](#pun2) [[3]](#pun3)
-4. Don't spam stickers nor messages. [[2]](#pun2) [[3]](#pun3)
-5. You can promote your groups or channels on Saturday and Sunday GMT+07, as long as it's SFW, not a crypto or scam, and **NOT A WHATSAPP GROUP**. [[1]](#pun1) [[3]](#pun3)
-6. No NSFW allowed except if you have already given permission or the admins are asking for it. [[2]](#pun2) [[3]](#pun3)
-7. Don't send sketchy and/or spam links (for instance referral links). [[3]](#pun3)
+1. Use common sense. [[3]](#pun3 "Punishment No. 3")
+2. Most of the members here are Indonesians, hence Bahasa Indonesia and English language are allowed. [[1]](#pun1 "Punishment No. 1")
+3. No harsh words or slurs allowed, words like "fuck, shit" are okay within boundaries. [[1]](#pun1 "Punishment No. 1") [[2]](#pun2 "Punishment No. 2") [[3]](#pun3 "Punishment No. 3")
+4. Don't spam stickers nor messages. [[2]](#pun2 "Punishment No. 2") [[3]](#pun3 "Punishment No. 3")
+5. You can promote your groups or channels on Saturday and Sunday GMT+07, as long as it's SFW, not a crypto or scam, and **NOT A WHATSAPP GROUP**. [[1]](#pun1 "Punishment No. 1") [[3]](#pun3 "Punishment No. 3")
+6. No NSFW allowed except if you have already given permission or the admins are asking for it. [[2]](#pun2 "Punishment No. 2") [[3]](#pun3 "Punishment No. 3")
+7. Don't send sketchy and/or spam links (for instance referral links). [[3]](#pun3 "Punishment No. 3")
 8. Debate is encouraged.
 9. Be polite and have fun, you can talk about OOT stuff here (except **KPOP**).
 10. If you see someone is not abiding the rules, /report them and wait until admins come to handle.
 
 #### Punishments
 <ol>
-  <li id="pun1">Will get called out from admins.</li>
-  <li id="pun2">/warn, 5 warns = mute</li>
-  <li id="pun3">/tmute, /mute, /ban</li>
+  <li name="pun1">Will get called out from admins.</li>
+  <li name="pun2">/warn, 5 warns = mute</li>
+  <li name="pun3">/tmute, /mute, /ban</li>
 </ol>
 
 #### GNU/Weeb Debate Ethics
@@ -91,17 +93,13 @@ For further information, see:
 4. Commits **MUST** always contain "Signed-off-by" tag with corresponding email address (except for merge commit. Merge commit may not have sign-off).
 
     Commit format will be like this:
-
-    > **Title**
-    >
-    > _empty line_
-    >
-    > **Description**
-    >
-    > _empty line_
-    >
-    > **Signed-off-by with your name and email**
-
+    
+        Title
+        
+        Description about your changes.
+        
+        Signed-off-by: Your Name <your@email.com>
+    
     Example:
     > commit b0979d16ec3357d03a3396b8c0658f7bcaceb943
     >
