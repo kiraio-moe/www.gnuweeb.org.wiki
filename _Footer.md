@@ -1,0 +1,1 @@
+<p align="center">Made with :heart: by <a href="https://gnuweeb.org" title="GNU/Weeb">GNU/Weeb</a></p>
